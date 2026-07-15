@@ -1,0 +1,14 @@
+from sqlalchemy import Column, Integer, String
+from database import Base
+
+class Student(Base):
+    __tablename__ = "students"
+
+    user_id = Column(Integer, primary_key=True, index=True)
+    name = Column(String, index=True)
+    email = Column(String, unique=True, index=True)
+    password = Column(Integer)
+    maths = Column(Integer)
+    science = Column(Integer)
+    social = Column(Integer)
+    english = Column(Integer)
