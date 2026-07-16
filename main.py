@@ -86,3 +86,4 @@ def read_all_students(name: Optional[str] = None, user_id: int = None, english: 
     if name is None and user_id is None:
         students = db.query(Student).all()
         return students
+    
